@@ -1,5 +1,6 @@
 import { Package, MapPin, Phone, Mail, Facebook, Instagram } from 'lucide-react'
 import Link from 'next/link'
+import CurrentYear from './CurrentYear'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -105,7 +106,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-navy-light mt-8 pt-8 text-center text-cool-100 text-sm">
-          <p>&copy; {currentYear} Bin There Totes. All rights reserved. Proudly Veteran-Owned.</p>
+          <p>&copy; <CurrentYear initial={currentYear} /> Bin There Totes. All rights reserved. Proudly Veteran-Owned.</p>
         </div>
       </div>
     </footer>
